@@ -1,1 +1,1 @@
-Welcome to the mlbox wiki!
+Please visit https://mlperf.github.io/mlcube/

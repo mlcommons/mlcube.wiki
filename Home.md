@@ -1,1 +1,1 @@
-Please visit https://mlperf.github.io/mlcube/
+Please visit https://mlcommons.github.io/mlcube/
